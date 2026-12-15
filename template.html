@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketing analytics dashboard</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14213d;--mute:#5b6478;--line:#e2e5ec;--accent:#2563eb;--good:#15803d;--bad:#b91c1c;--c1:#2563eb;--c2:#d97706}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f172a;--card:#1e293b;--ink:#e8edf6;--mute:#9aa6bb;--line:#334155;--accent:#60a5fa;--good:#4ade80;--bad:#f87171;--c1:#60a5fa;--c2:#fbbf24}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:22px;margin:0}h2{font-size:15px;margin:0 0 10px}.sub{color:var(--mute);margin:2px 0 16px;font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+button.on{border-color:var(--accent);color:var(--accent);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.k .l{color:var(--mute);font-size:12px}.k .v{font-size:24px;font-weight:700}.k .d{font-size:12px}
+.good{color:var(--good)}.bad{color:var(--bad)}.neu{color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-weight:600;cursor:pointer}
+tbody tr[data-ch]{cursor:pointer}tbody tr.sel{background:color-mix(in srgb,var(--accent) 12%,transparent)}tbody tr[data-ch]:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.scroll{overflow-x:auto}.cplbar{display:inline-block;height:8px;border-radius:4px;background:var(--c2);vertical-align:middle;margin-right:6px}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--mute);font-size:11px}.note{color:var(--mute);font-size:12px;margin-top:8px}
+</style></head><body><div class="wrap">
+<h1>Marketing analytics dashboard</h1>
+<p class="sub">Sample data (made up): 90 days, 6 channels, 13 campaigns. Click a channel row to drill down.</p>
+<div class="bar"><label>Period <select id="range"><option value="30">Last 30 days</option><option value="45">Last 45 days</option><option value="90">All 90 days</option></select></label>
+<span id="chips"></span></div>
+<div class="kpis" id="kpis"></div>
+<div class="grid2"><div class="card"><h2 id="t1"></h2><div id="c1"></div></div><div class="card"><h2 id="t2"></h2><div id="c2"></div></div></div>
+<div class="card" style="margin-bottom:14px"><h2>Channels (click a row to drill down)</h2><div class="scroll"><table id="chtab"></table></div></div>
+<div class="card"><h2 id="t3"></h2><div class="scroll"><table id="camptab"></table></div><p class="note" id="note"></p></div>
+</div>
+<script>
+const ROWS=/*DATA*/;const LAST=ROWS[ROWS.length-1].d;
+const S={range:30,ch:null,sort:"cpl",dir:1};
+const D0=new Date("2026-09-16T00:00:00Z").getTime();
+const di=s=>Math.round((new Date(s+"T00:00:00Z").getTime()-D0)/864e5);const MAXI=di(LAST);
+const R=n=>"₹"+Math.round(n).toLocaleString("en-IN");const N=n=>Math.round(n).toLocaleString("en-IN");const P=n=>(n*100).toFixed(1)+"%";
+const sum=rs=>{const a={spend:0,imp:0,clk:0,leads:0};rs.forEach(r=>{a.spend+=r.spend;a.imp+=r.imp;a.clk+=r.clk;a.leads+=r.leads});
+ a.cpl=a.leads?a.spend/a.leads:0;a.ctr=a.imp?a.clk/a.imp:0;a.cvr=a.clk?a.leads/a.clk:0;return a};
+const win=(from,to,ch)=>ROWS.filter(r=>{const i=di(r.d);return i>from&&i<=to&&(!ch||r.ch===ch)});
+function kpis(){const cur=sum(win(MAXI-S.range,MAXI,S.ch));const hasPrev=S.range*2<=MAXI+1;const prev=hasPrev?sum(win(MAXI-2*S.range,MAXI-S.range,S.ch)):null;
+ const defs=[["Spend",R(cur.spend),"spend",null],["Clicks",N(cur.clk),"clk",1],["Leads",N(cur.leads),"leads",1],["Cost per lead",R(cur.cpl),"cpl",-1],["Click rate",P(cur.ctr),"ctr",1],["Lead rate",P(cur.cvr),"cvr",1]];
+ document.getElementById("kpis").innerHTML=defs.map(([l,v,k,g])=>{let d='<span class="neu">no earlier period</span>';
+  if(prev&&prev[k]){const ch=cur[k]/prev[k]-1;const cls=g==null?"neu":(ch*g>0?"good":"bad");d=`<span class="${cls}">${ch>=0?"▲":"▼"} ${Math.abs(ch*100).toFixed(1)}% vs previous ${S.range} days</span>`}
+  return`<div class="card k"><div class="l">${l}</div><div class="v">${v}</div><div class="d">${d}</div></div>`}).join("")}
+function series(){const days=[];for(let i=0;i<=MAXI;i++)days.push({sp:0,ld:0});
+ ROWS.forEach(r=>{if(!S.ch||r.ch===S.ch){const x=days[di(r.d)];x.sp+=r.spend;x.ld+=r.leads}});
+ const out=[];for(let i=Math.max(6,MAXI-S.range+1);i<=MAXI;i++){let sp=0,ld=0;for(let j=i-6;j<=i;j++){sp+=days[j].sp;ld+=days[j].ld}
+  out.push({i,ld,cpl:ld?sp/ld:0})}return out}
+function line(el,pts,color,fmt){const W=560,H=210,m={l:48,r:10,t:10,b:24};const ys=pts.map(p=>p.y),lo=0,hi=Math.max(...ys)*1.1||1;
+ const x=i=>m.l+(W-m.l-m.r)*i/(pts.length-1),y=v=>H-m.b-(H-m.t-m.b)*(v-lo)/(hi-lo);
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${fmt(v)}</text>`}
+ s+=`<polyline fill="none" stroke="${color}" stroke-width="2.2" points="${pts.map((p,i)=>x(i)+","+y(p.y)).join(" ")}"/>`;
+ [0,Math.floor(pts.length/2),pts.length-1].forEach(i=>{const d=new Date(D0+pts[i].i*864e5).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});s+=`<text x="${x(i)}" y="${H-6}" text-anchor="${i==0?"start":i==pts.length-1?"end":"middle"}">${d}</text>`});
+ pts.forEach((p,i)=>{if(i%3==0)s+=`<circle cx="${x(i)}" cy="${y(p.y)}" r="5" fill="transparent"><title>${new Date(D0+p.i*864e5).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"})}: ${fmt(p.y)}</title></circle>`});
+ el.innerHTML=s+"</svg>"}
+function charts(){const sc=S.ch||"all channels";const se=series();
+ document.getElementById("t1").textContent="Leads, 7-day total ("+sc+")";document.getElementById("t2").textContent="Cost per lead, 7-day ("+sc+")";
+ line(document.getElementById("c1"),se.map(p=>({i:p.i,y:p.ld})),"var(--c1)",N);line(document.getElementById("c2"),se.map(p=>({i:p.i,y:p.cpl})),"var(--c2)",R)}
+function head(cols){return"<thead><tr>"+cols.map(([k,l])=>`<th data-k="${k}">${l}${S.sort===k?(S.dir>0?" ▲":" ▼"):""}</th>`).join("")+"</tr></thead>"}
+function grp(rs,key){const m={};rs.forEach(r=>{(m[r[key]]=m[r[key]]||[]).push(r)});return Object.entries(m).map(([k,v])=>({name:k,ch:v[0].ch,...sum(v)}))}
+function tables(){const cols=[["name","Name"],["spend","Spend"],["clk","Clicks"],["leads","Leads"],["ctr","Click rate"],["cvr","Lead rate"],["cpl","Cost per lead"]];
+ const rs=win(MAXI-S.range,MAXI,null);const chs=grp(rs,"ch").sort((a,b)=>(a[S.sort]>b[S.sort]?1:-1)*S.dir);const mx=Math.max(...chs.map(c=>c.cpl));
+ document.getElementById("chtab").innerHTML=head(cols.map(c=>c[0]=="name"?["name","Channel"]:c))+"<tbody>"+chs.map(c=>`<tr data-ch="${c.name}" tabindex="0" class="${S.ch===c.name?"sel":""}"><td>${c.name}</td><td>${R(c.spend)}</td><td>${N(c.clk)}</td><td>${N(c.leads)}</td><td>${P(c.ctr)}</td><td>${P(c.cvr)}</td><td><span class="cplbar" style="width:${Math.max(2,c.cpl/mx*70)}px"></span>${R(c.cpl)}</td></tr>`).join("")+"</tbody>";
+ const cr=win(MAXI-S.range,MAXI,S.ch);const cs=grp(cr,"camp").sort((a,b)=>(a[S.sort]>b[S.sort]?1:-1)*S.dir);
+ document.getElementById("t3").textContent="Campaigns"+(S.ch?" in "+S.ch:" (all channels)");
+ document.getElementById("camptab").innerHTML=head(cols.map(c=>c[0]=="name"?["name","Campaign"]:c)).replace("</tr>","</tr>")+"<tbody>"+cs.map(c=>`<tr><td>${c.name} <span class="neu">${S.ch?"":"· "+c.ch}</span></td><td>${R(c.spend)}</td><td>${N(c.clk)}</td><td>${N(c.leads)}</td><td>${P(c.ctr)}</td><td>${P(c.cvr)}</td><td>${R(c.cpl)}</td></tr>`).join("")+"</tbody>";
+ document.getElementById("note").textContent=S.ch?"Showing "+S.ch+" only. Pick “All channels” above to go back.":"Click a channel row above to see only its campaigns and trends."}
+function chips(){const el=document.getElementById("chips");const names=[...new Set(ROWS.map(r=>r.ch))];
+ el.innerHTML=[["All channels",null],...names.map(n=>[n,n])].map(([l,v])=>`<button data-v="${v||""}" class="${S.ch===v?"on":""}">${l}</button>`).join(" ")}
+function draw(){chips();kpis();charts();tables()}
+document.addEventListener("click",e=>{const b=e.target.closest("#chips button"),tr=e.target.closest("tr[data-ch]"),th=e.target.closest("th[data-k]");
+ if(b){S.ch=b.dataset.v||null}else if(tr){S.ch=S.ch===tr.dataset.ch?null:tr.dataset.ch}else if(th){const k=th.dataset.k;S.dir=S.sort===k?-S.dir:1;S.sort=k}else return;draw()});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches("tr[data-ch]"))e.target.click()});
+document.getElementById("range").addEventListener("change",e=>{S.range=+e.target.value;draw()});
+draw();
+</script></body></html>

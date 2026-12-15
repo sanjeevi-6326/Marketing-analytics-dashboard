@@ -1,0 +1,1171 @@
+date,channel,campaign,spend,impressions,clicks,leads
+2026-09-16,Google Search,Brand,3728,4128,258,15
+2026-09-17,Google Search,Brand,3911,4707,265,27
+2026-09-18,Google Search,Brand,3151,3798,248,17
+2026-09-19,Google Search,Brand,2349,3455,197,18
+2026-09-20,Google Search,Brand,2342,2907,184,15
+2026-09-21,Google Search,Brand,3492,4579,258,19
+2026-09-22,Google Search,Brand,2937,3552,231,20
+2026-09-23,Google Search,Brand,3766,4701,289,20
+2026-09-24,Google Search,Brand,3533,4105,267,14
+2026-09-25,Google Search,Brand,3505,4377,238,14
+2026-09-26,Google Search,Brand,2572,3133,179,11
+2026-09-27,Google Search,Brand,2579,2588,164,13
+2026-09-28,Google Search,Brand,3062,3565,206,20
+2026-09-29,Google Search,Brand,3542,3518,225,11
+2026-09-30,Google Search,Brand,3871,4080,255,13
+2026-10-01,Google Search,Brand,3953,4787,302,23
+2026-10-02,Google Search,Brand,3003,3906,237,20
+2026-10-03,Google Search,Brand,2461,2888,182,12
+2026-10-04,Google Search,Brand,2075,2228,137,8
+2026-10-05,Google Search,Brand,3815,3864,240,20
+2026-10-06,Google Search,Brand,3474,3616,235,13
+2026-10-07,Google Search,Brand,3510,4585,291,24
+2026-10-08,Google Search,Brand,2943,3927,231,16
+2026-10-09,Google Search,Brand,2949,3298,215,14
+2026-10-10,Google Search,Brand,2730,3156,178,14
+2026-10-11,Google Search,Brand,2221,3089,169,11
+2026-10-12,Google Search,Brand,2935,3806,245,25
+2026-10-13,Google Search,Brand,3499,4102,259,23
+2026-10-14,Google Search,Brand,3054,4115,223,15
+2026-10-15,Google Search,Brand,3953,5136,314,30
+2026-10-16,Google Search,Brand,3356,3521,212,15
+2026-10-17,Google Search,Brand,2437,2793,160,7
+2026-10-18,Google Search,Brand,2090,2525,156,8
+2026-10-19,Google Search,Brand,3411,3957,226,14
+2026-10-20,Google Search,Brand,3857,4429,256,17
+2026-10-21,Google Search,Brand,2934,3297,188,7
+2026-10-22,Google Search,Brand,3855,5041,293,11
+2026-10-23,Google Search,Brand,3670,4821,287,20
+2026-10-24,Google Search,Brand,2282,2703,175,15
+2026-10-25,Google Search,Brand,2405,2590,169,11
+2026-10-26,Google Search,Brand,3592,4758,288,25
+2026-10-27,Google Search,Brand,3297,3630,220,11
+2026-10-28,Google Search,Brand,2986,3620,219,17
+2026-10-29,Google Search,Brand,3887,3996,257,19
+2026-10-30,Google Search,Brand,3026,3726,215,13
+2026-10-31,Google Search,Brand,2599,2741,162,16
+2026-11-01,Google Search,Brand,2456,2844,175,12
+2026-11-02,Google Search,Brand,3500,4261,274,21
+2026-11-03,Google Search,Brand,3891,5053,289,22
+2026-11-04,Google Search,Brand,3308,4142,237,24
+2026-11-05,Google Search,Brand,3179,3961,224,19
+2026-11-06,Google Search,Brand,3627,4421,280,24
+2026-11-07,Google Search,Brand,2186,2557,149,11
+2026-11-08,Google Search,Brand,2263,2600,149,6
+2026-11-09,Google Search,Brand,3018,3562,231,18
+2026-11-10,Google Search,Brand,3771,4689,283,16
+2026-11-11,Google Search,Brand,3855,4871,296,27
+2026-11-12,Google Search,Brand,2989,3191,188,15
+2026-11-13,Google Search,Brand,3911,4419,266,20
+2026-11-14,Google Search,Brand,2714,3275,189,10
+2026-11-15,Google Search,Brand,2445,2552,167,15
+2026-11-16,Google Search,Brand,2955,3559,217,14
+2026-11-17,Google Search,Brand,3361,3696,211,13
+2026-11-18,Google Search,Brand,3284,4183,254,22
+2026-11-19,Google Search,Brand,3331,3602,227,14
+2026-11-20,Google Search,Brand,3679,4325,265,15
+2026-11-21,Google Search,Brand,2119,2801,175,15
+2026-11-22,Google Search,Brand,2368,2864,166,20
+2026-11-23,Google Search,Brand,3799,4451,250,18
+2026-11-24,Google Search,Brand,2923,3413,186,22
+2026-11-25,Google Search,Brand,3655,4974,301,22
+2026-11-26,Google Search,Brand,3609,4329,259,17
+2026-11-27,Google Search,Brand,3664,4525,251,16
+2026-11-28,Google Search,Brand,2564,2766,175,13
+2026-11-29,Google Search,Brand,2704,3387,188,8
+2026-11-30,Google Search,Brand,3194,4032,254,16
+2026-12-01,Google Search,Brand,3068,3782,229,15
+2026-12-02,Google Search,Brand,3093,4290,246,16
+2026-12-03,Google Search,Brand,3435,3915,256,18
+2026-12-04,Google Search,Brand,3499,4482,261,21
+2026-12-05,Google Search,Brand,2425,2811,159,7
+2026-12-06,Google Search,Brand,2409,2549,149,10
+2026-12-07,Google Search,Brand,3933,4562,251,17
+2026-12-08,Google Search,Brand,3240,4672,267,26
+2026-12-09,Google Search,Brand,3657,4364,252,22
+2026-12-10,Google Search,Brand,3502,4290,237,14
+2026-12-11,Google Search,Brand,3539,4864,292,19
+2026-12-12,Google Search,Brand,2653,2950,171,11
+2026-12-13,Google Search,Brand,2544,3506,204,13
+2026-12-14,Google Search,Brand,3861,5091,291,27
+2026-09-16,Google Search,Generic,2564,2572,168,8
+2026-09-17,Google Search,Generic,2661,2545,165,5
+2026-09-18,Google Search,Generic,2678,3843,216,12
+2026-09-19,Google Search,Generic,1910,2815,155,12
+2026-09-20,Google Search,Generic,1833,2223,131,11
+2026-09-21,Google Search,Generic,2592,2960,170,9
+2026-09-22,Google Search,Generic,2920,2851,187,7
+2026-09-23,Google Search,Generic,2773,3197,200,10
+2026-09-24,Google Search,Generic,2910,3111,194,14
+2026-09-25,Google Search,Generic,2267,2841,173,12
+2026-09-26,Google Search,Generic,2003,2451,149,4
+2026-09-27,Google Search,Generic,1850,2078,136,7
+2026-09-28,Google Search,Generic,2287,2637,154,11
+2026-09-29,Google Search,Generic,2687,3775,220,12
+2026-09-30,Google Search,Generic,2324,2847,180,9
+2026-10-01,Google Search,Generic,2316,2445,152,9
+2026-10-02,Google Search,Generic,2195,2495,158,11
+2026-10-03,Google Search,Generic,1669,1793,107,9
+2026-10-04,Google Search,Generic,1895,2113,138,10
+2026-10-05,Google Search,Generic,2470,3083,171,6
+2026-10-06,Google Search,Generic,2586,3073,184,4
+2026-10-07,Google Search,Generic,2809,3527,228,14
+2026-10-08,Google Search,Generic,2194,2576,152,10
+2026-10-09,Google Search,Generic,2561,2603,167,12
+2026-10-10,Google Search,Generic,1603,1656,108,5
+2026-10-11,Google Search,Generic,1835,2014,128,9
+2026-10-12,Google Search,Generic,2880,3553,221,21
+2026-10-13,Google Search,Generic,2515,2689,166,9
+2026-10-14,Google Search,Generic,2222,2771,174,4
+2026-10-15,Google Search,Generic,2161,2547,166,13
+2026-10-16,Google Search,Generic,2357,2942,190,10
+2026-10-17,Google Search,Generic,1639,1841,113,7
+2026-10-18,Google Search,Generic,1531,1634,104,11
+2026-10-19,Google Search,Generic,2817,4063,220,11
+2026-10-20,Google Search,Generic,2591,3147,196,9
+2026-10-21,Google Search,Generic,2322,3232,174,8
+2026-10-22,Google Search,Generic,2786,3665,208,12
+2026-10-23,Google Search,Generic,2777,2782,181,6
+2026-10-24,Google Search,Generic,1668,2167,132,8
+2026-10-25,Google Search,Generic,1554,2020,121,14
+2026-10-26,Google Search,Generic,2662,3313,199,9
+2026-10-27,Google Search,Generic,2899,3384,219,15
+2026-10-28,Google Search,Generic,2368,2952,190,15
+2026-10-29,Google Search,Generic,2602,3687,213,12
+2026-10-30,Google Search,Generic,2477,2834,159,6
+2026-10-31,Google Search,Generic,1563,1669,99,6
+2026-11-01,Google Search,Generic,1553,2023,109,6
+2026-11-02,Google Search,Generic,2903,3802,211,13
+2026-11-03,Google Search,Generic,2314,2571,143,11
+2026-11-04,Google Search,Generic,2782,2794,176,9
+2026-11-05,Google Search,Generic,2904,3115,198,16
+2026-11-06,Google Search,Generic,2427,3455,192,12
+2026-11-07,Google Search,Generic,1600,2110,117,8
+2026-11-08,Google Search,Generic,1753,2055,111,6
+2026-11-09,Google Search,Generic,2447,3400,198,7
+2026-11-10,Google Search,Generic,2449,2527,157,12
+2026-11-11,Google Search,Generic,2406,3541,198,14
+2026-11-12,Google Search,Generic,2869,3265,213,19
+2026-11-13,Google Search,Generic,2338,2718,166,7
+2026-11-14,Google Search,Generic,1830,2030,118,6
+2026-11-15,Google Search,Generic,1983,2490,136,7
+2026-11-16,Google Search,Generic,2901,4243,230,14
+2026-11-17,Google Search,Generic,2429,2866,172,4
+2026-11-18,Google Search,Generic,2857,3268,188,9
+2026-11-19,Google Search,Generic,2444,3419,202,21
+2026-11-20,Google Search,Generic,2685,3151,193,10
+2026-11-21,Google Search,Generic,1717,2332,127,5
+2026-11-22,Google Search,Generic,1766,2469,137,4
+2026-11-23,Google Search,Generic,2546,2840,168,7
+2026-11-24,Google Search,Generic,2471,2876,167,9
+2026-11-25,Google Search,Generic,2308,2762,171,6
+2026-11-26,Google Search,Generic,2375,2492,161,10
+2026-11-27,Google Search,Generic,2846,4030,238,13
+2026-11-28,Google Search,Generic,1915,2206,127,2
+2026-11-29,Google Search,Generic,1919,2244,135,10
+2026-11-30,Google Search,Generic,2235,2653,157,5
+2026-12-01,Google Search,Generic,2637,2695,174,15
+2026-12-02,Google Search,Generic,2694,3036,189,12
+2026-12-03,Google Search,Generic,2744,3403,215,14
+2026-12-04,Google Search,Generic,2175,2428,139,7
+2026-12-05,Google Search,Generic,1630,1792,114,2
+2026-12-06,Google Search,Generic,1642,2041,132,9
+2026-12-07,Google Search,Generic,2351,2814,184,5
+2026-12-08,Google Search,Generic,2624,2856,168,7
+2026-12-09,Google Search,Generic,2762,3285,210,11
+2026-12-10,Google Search,Generic,2474,3317,200,9
+2026-12-11,Google Search,Generic,2671,3057,170,14
+2026-12-12,Google Search,Generic,1867,2646,143,12
+2026-12-13,Google Search,Generic,1800,2548,148,5
+2026-12-14,Google Search,Generic,2316,3025,193,10
+2026-09-16,Google Search,Competitor,1468,1696,99,4
+2026-09-17,Google Search,Competitor,1707,1823,118,5
+2026-09-18,Google Search,Competitor,1528,1749,106,2
+2026-09-19,Google Search,Competitor,1261,1865,100,7
+2026-09-20,Google Search,Competitor,1253,1475,97,2
+2026-09-21,Google Search,Competitor,1638,1767,107,5
+2026-09-22,Google Search,Competitor,1515,2141,115,4
+2026-09-23,Google Search,Competitor,1531,1701,97,1
+2026-09-24,Google Search,Competitor,1661,1591,104,2
+2026-09-25,Google Search,Competitor,1694,2299,125,7
+2026-09-26,Google Search,Competitor,1164,1453,92,2
+2026-09-27,Google Search,Competitor,1185,1687,91,1
+2026-09-28,Google Search,Competitor,1622,2340,131,7
+2026-09-29,Google Search,Competitor,1567,2069,120,6
+2026-09-30,Google Search,Competitor,1830,2203,122,5
+2026-10-01,Google Search,Competitor,1553,1789,102,3
+2026-10-02,Google Search,Competitor,1552,1899,116,2
+2026-10-03,Google Search,Competitor,980,1202,72,2
+2026-10-04,Google Search,Competitor,1081,1292,83,3
+2026-10-05,Google Search,Competitor,1508,1773,106,3
+2026-10-06,Google Search,Competitor,1690,1634,107,2
+2026-10-07,Google Search,Competitor,1719,2071,125,2
+2026-10-08,Google Search,Competitor,1814,2450,145,13
+2026-10-09,Google Search,Competitor,1815,2060,123,3
+2026-10-10,Google Search,Competitor,1120,1291,76,4
+2026-10-11,Google Search,Competitor,1306,1688,95,3
+2026-10-12,Google Search,Competitor,1412,1840,101,7
+2026-10-13,Google Search,Competitor,1842,1890,120,4
+2026-10-14,Google Search,Competitor,1484,2146,119,4
+2026-10-15,Google Search,Competitor,1884,2182,123,5
+2026-10-16,Google Search,Competitor,1490,1452,93,3
+2026-10-17,Google Search,Competitor,998,1227,67,5
+2026-10-18,Google Search,Competitor,992,1107,69,1
+2026-10-19,Google Search,Competitor,1572,1602,101,2
+2026-10-20,Google Search,Competitor,1472,1630,92,3
+2026-10-21,Google Search,Competitor,1718,1821,115,4
+2026-10-22,Google Search,Competitor,1573,1814,107,7
+2026-10-23,Google Search,Competitor,1494,1526,95,6
+2026-10-24,Google Search,Competitor,1299,1845,99,4
+2026-10-25,Google Search,Competitor,1301,1361,87,2
+2026-10-26,Google Search,Competitor,1404,1366,89,1
+2026-10-27,Google Search,Competitor,1591,1669,99,5
+2026-10-28,Google Search,Competitor,1711,2047,129,1
+2026-10-29,Google Search,Competitor,1431,1751,110,2
+2026-10-30,Google Search,Competitor,1853,1965,119,2
+2026-10-31,Google Search,Competitor,1242,1382,84,5
+2026-11-01,Google Search,Competitor,1057,1178,76,4
+2026-11-02,Google Search,Competitor,1570,1841,119,8
+2026-11-03,Google Search,Competitor,1859,1983,117,3
+2026-11-04,Google Search,Competitor,1521,2202,123,5
+2026-11-05,Google Search,Competitor,1592,1740,109,5
+2026-11-06,Google Search,Competitor,1510,2174,119,4
+2026-11-07,Google Search,Competitor,1031,1179,76,5
+2026-11-08,Google Search,Competitor,1182,1353,85,5
+2026-11-09,Google Search,Competitor,1802,2182,136,4
+2026-11-10,Google Search,Competitor,1609,2072,125,5
+2026-11-11,Google Search,Competitor,1828,2135,126,4
+2026-11-12,Google Search,Competitor,1687,2095,136,7
+2026-11-13,Google Search,Competitor,1824,2398,135,8
+2026-11-14,Google Search,Competitor,1228,1562,87,3
+2026-11-15,Google Search,Competitor,1120,1537,90,2
+2026-11-16,Google Search,Competitor,1453,1670,105,6
+2026-11-17,Google Search,Competitor,1729,2166,137,4
+2026-11-18,Google Search,Competitor,1609,1740,106,2
+2026-11-19,Google Search,Competitor,1828,2325,134,8
+2026-11-20,Google Search,Competitor,1427,1556,99,3
+2026-11-21,Google Search,Competitor,1305,1354,81,1
+2026-11-22,Google Search,Competitor,1261,1474,90,4
+2026-11-23,Google Search,Competitor,1634,1963,109,4
+2026-11-24,Google Search,Competitor,1769,2476,138,3
+2026-11-25,Google Search,Competitor,1841,1813,115,2
+2026-11-26,Google Search,Competitor,1816,1788,113,4
+2026-11-27,Google Search,Competitor,1716,2229,123,6
+2026-11-28,Google Search,Competitor,1145,1420,82,2
+2026-11-29,Google Search,Competitor,1013,1482,81,5
+2026-11-30,Google Search,Competitor,1714,2149,130,10
+2026-12-01,Google Search,Competitor,1411,1872,101,4
+2026-12-02,Google Search,Competitor,1888,2608,157,9
+2026-12-03,Google Search,Competitor,1515,1781,101,3
+2026-12-04,Google Search,Competitor,1471,1608,96,0
+2026-12-05,Google Search,Competitor,1252,1352,83,2
+2026-12-06,Google Search,Competitor,1217,1495,86,3
+2026-12-07,Google Search,Competitor,1490,1583,101,3
+2026-12-08,Google Search,Competitor,1721,1977,110,2
+2026-12-09,Google Search,Competitor,1413,1544,92,1
+2026-12-10,Google Search,Competitor,1664,1751,105,2
+2026-12-11,Google Search,Competitor,1511,1817,108,2
+2026-12-12,Google Search,Competitor,1189,1582,98,5
+2026-12-13,Google Search,Competitor,1152,1155,74,3
+2026-12-14,Google Search,Competitor,1679,1774,106,5
+2026-09-16,Meta Ads,Lead Form,4200,73910,816,27
+2026-09-17,Meta Ads,Lead Form,3751,53499,625,15
+2026-09-18,Meta Ads,Lead Form,4742,71766,785,24
+2026-09-19,Meta Ads,Lead Form,2674,33858,397,14
+2026-09-20,Meta Ads,Lead Form,3036,43773,525,28
+2026-09-21,Meta Ads,Lead Form,4793,73893,869,28
+2026-09-22,Meta Ads,Lead Form,4300,67783,841,29
+2026-09-23,Meta Ads,Lead Form,4526,58125,766,32
+2026-09-24,Meta Ads,Lead Form,4839,72048,918,21
+2026-09-25,Meta Ads,Lead Form,4128,57271,642,33
+2026-09-26,Meta Ads,Lead Form,3288,43589,536,21
+2026-09-27,Meta Ads,Lead Form,3213,40534,503,17
+2026-09-28,Meta Ads,Lead Form,4040,51142,654,20
+2026-09-29,Meta Ads,Lead Form,4455,53644,708,19
+2026-09-30,Meta Ads,Lead Form,3804,48049,586,15
+2026-10-01,Meta Ads,Lead Form,3609,47580,598,12
+2026-10-02,Meta Ads,Lead Form,4154,46669,605,21
+2026-10-03,Meta Ads,Lead Form,2916,36458,449,12
+2026-10-04,Meta Ads,Lead Form,2533,40941,472,17
+2026-10-05,Meta Ads,Lead Form,4093,63307,739,19
+2026-10-06,Meta Ads,Lead Form,4665,70989,814,33
+2026-10-07,Meta Ads,Lead Form,4843,64959,835,20
+2026-10-08,Meta Ads,Lead Form,3611,53353,695,30
+2026-10-09,Meta Ads,Lead Form,4148,51708,669,19
+2026-10-10,Meta Ads,Lead Form,3330,40789,499,14
+2026-10-11,Meta Ads,Lead Form,2807,41937,503,27
+2026-10-12,Meta Ads,Lead Form,4220,63820,731,26
+2026-10-13,Meta Ads,Lead Form,4810,58954,773,23
+2026-10-14,Meta Ads,Lead Form,4706,59508,700,24
+2026-10-15,Meta Ads,Lead Form,4081,50860,644,25
+2026-10-16,Meta Ads,Lead Form,4605,60017,732,23
+2026-10-17,Meta Ads,Lead Form,3041,39098,468,14
+2026-10-18,Meta Ads,Lead Form,3229,48643,532,22
+2026-10-19,Meta Ads,Lead Form,4315,49394,632,15
+2026-10-20,Meta Ads,Lead Form,4089,47947,618,21
+2026-10-21,Meta Ads,Lead Form,3884,59798,755,24
+2026-10-22,Meta Ads,Lead Form,4638,66285,752,26
+2026-10-23,Meta Ads,Lead Form,4740,72076,789,29
+2026-10-24,Meta Ads,Lead Form,3201,45721,579,19
+2026-10-25,Meta Ads,Lead Form,3095,39301,509,18
+2026-10-26,Meta Ads,Lead Form,4851,79602,923,30
+2026-10-27,Meta Ads,Lead Form,4167,54730,693,39
+2026-10-28,Meta Ads,Lead Form,4479,53756,667,31
+2026-10-29,Meta Ads,Lead Form,4169,60114,725,36
+2026-10-30,Meta Ads,Lead Form,4702,61929,791,25
+2026-10-31,Meta Ads,Lead Form,3122,46751,515,19
+2026-11-01,Meta Ads,Lead Form,2952,40769,507,14
+2026-11-02,Meta Ads,Lead Form,3740,52750,604,23
+2026-11-03,Meta Ads,Lead Form,4689,58382,769,30
+2026-11-04,Meta Ads,Lead Form,4403,58242,757,38
+2026-11-05,Meta Ads,Lead Form,4306,55816,666,30
+2026-11-06,Meta Ads,Lead Form,4811,73287,791,35
+2026-11-07,Meta Ads,Lead Form,2772,39859,473,14
+2026-11-08,Meta Ads,Lead Form,2948,42676,541,15
+2026-11-09,Meta Ads,Lead Form,4481,60452,700,30
+2026-11-10,Meta Ads,Lead Form,4858,61109,788,32
+2026-11-11,Meta Ads,Lead Form,3967,62309,735,20
+2026-11-12,Meta Ads,Lead Form,3679,42951,536,17
+2026-11-13,Meta Ads,Lead Form,4291,57168,678,25
+2026-11-14,Meta Ads,Lead Form,2958,38029,493,14
+2026-11-15,Meta Ads,Lead Form,3371,44586,574,14
+2026-11-16,Meta Ads,Lead Form,4714,69821,867,30
+2026-11-17,Meta Ads,Lead Form,4180,60808,796,31
+2026-11-18,Meta Ads,Lead Form,4638,71640,884,40
+2026-11-19,Meta Ads,Lead Form,4861,66648,735,31
+2026-11-20,Meta Ads,Lead Form,4180,59608,660,18
+2026-11-21,Meta Ads,Lead Form,2718,34326,430,5
+2026-11-22,Meta Ads,Lead Form,3080,42528,549,13
+2026-11-23,Meta Ads,Lead Form,3877,46130,579,24
+2026-11-24,Meta Ads,Lead Form,4105,61142,797,21
+2026-11-25,Meta Ads,Lead Form,3977,58236,756,17
+2026-11-26,Meta Ads,Lead Form,3604,52621,570,15
+2026-11-27,Meta Ads,Lead Form,4472,74765,868,39
+2026-11-28,Meta Ads,Lead Form,2854,32840,421,13
+2026-11-29,Meta Ads,Lead Form,2566,38429,468,17
+2026-11-30,Meta Ads,Lead Form,4277,54711,652,23
+2026-12-01,Meta Ads,Lead Form,4138,54013,600,19
+2026-12-02,Meta Ads,Lead Form,3954,66554,728,19
+2026-12-03,Meta Ads,Lead Form,3770,45075,566,28
+2026-12-04,Meta Ads,Lead Form,4839,59705,768,14
+2026-12-05,Meta Ads,Lead Form,2982,35873,434,14
+2026-12-06,Meta Ads,Lead Form,2518,34998,459,11
+2026-12-07,Meta Ads,Lead Form,3823,55447,607,21
+2026-12-08,Meta Ads,Lead Form,3692,56981,710,24
+2026-12-09,Meta Ads,Lead Form,3689,59521,642,25
+2026-12-10,Meta Ads,Lead Form,3977,60060,739,19
+2026-12-11,Meta Ads,Lead Form,4011,56964,709,19
+2026-12-12,Meta Ads,Lead Form,2941,40257,451,23
+2026-12-13,Meta Ads,Lead Form,2533,41444,482,13
+2026-12-14,Meta Ads,Lead Form,4803,56037,729,20
+2026-09-16,Meta Ads,Retargeting,3394,48082,611,26
+2026-09-17,Meta Ads,Retargeting,2742,37269,460,11
+2026-09-18,Meta Ads,Retargeting,3398,45985,524,15
+2026-09-19,Meta Ads,Retargeting,2446,33290,412,12
+2026-09-20,Meta Ads,Retargeting,1881,27722,337,15
+2026-09-21,Meta Ads,Retargeting,3435,55066,624,13
+2026-09-22,Meta Ads,Retargeting,2690,41443,508,18
+2026-09-23,Meta Ads,Retargeting,3045,39853,515,13
+2026-09-24,Meta Ads,Retargeting,3514,51715,655,14
+2026-09-25,Meta Ads,Retargeting,2732,40071,463,17
+2026-09-26,Meta Ads,Retargeting,2305,38909,447,13
+2026-09-27,Meta Ads,Retargeting,2393,30669,394,7
+2026-09-28,Meta Ads,Retargeting,3438,54130,614,11
+2026-09-29,Meta Ads,Retargeting,3469,43534,541,11
+2026-09-30,Meta Ads,Retargeting,3525,48727,558,22
+2026-10-01,Meta Ads,Retargeting,3386,56219,617,15
+2026-10-02,Meta Ads,Retargeting,3155,35407,463,16
+2026-10-03,Meta Ads,Retargeting,2384,36610,456,10
+2026-10-04,Meta Ads,Retargeting,2362,37574,436,9
+2026-10-05,Meta Ads,Retargeting,2918,36794,448,14
+2026-10-06,Meta Ads,Retargeting,2942,33206,437,16
+2026-10-07,Meta Ads,Retargeting,3079,36859,454,14
+2026-10-08,Meta Ads,Retargeting,2793,38780,471,18
+2026-10-09,Meta Ads,Retargeting,2686,32630,421,16
+2026-10-10,Meta Ads,Retargeting,2104,28067,338,12
+2026-10-11,Meta Ads,Retargeting,2384,38313,441,8
+2026-10-12,Meta Ads,Retargeting,2809,43564,529,17
+2026-10-13,Meta Ads,Retargeting,3226,46376,600,17
+2026-10-14,Meta Ads,Retargeting,3515,51171,657,18
+2026-10-15,Meta Ads,Retargeting,3573,39700,521,18
+2026-10-16,Meta Ads,Retargeting,3001,39747,497,15
+2026-10-17,Meta Ads,Retargeting,2225,35879,407,18
+2026-10-18,Meta Ads,Retargeting,2165,36822,399,12
+2026-10-19,Meta Ads,Retargeting,3071,45438,575,17
+2026-10-20,Meta Ads,Retargeting,2809,42240,495,13
+2026-10-21,Meta Ads,Retargeting,2839,32971,428,8
+2026-10-22,Meta Ads,Retargeting,2919,44619,544,11
+2026-10-23,Meta Ads,Retargeting,3281,47882,617,15
+2026-10-24,Meta Ads,Retargeting,2259,36297,429,18
+2026-10-25,Meta Ads,Retargeting,2307,33673,393,16
+2026-10-26,Meta Ads,Retargeting,2843,40195,442,17
+2026-10-27,Meta Ads,Retargeting,2978,36689,481,14
+2026-10-28,Meta Ads,Retargeting,3225,45294,497,12
+2026-10-29,Meta Ads,Retargeting,3214,45867,504,17
+2026-10-30,Meta Ads,Retargeting,3151,43802,524,9
+2026-10-31,Meta Ads,Retargeting,2472,32892,394,15
+2026-11-01,Meta Ads,Retargeting,2035,26390,341,11
+2026-11-02,Meta Ads,Retargeting,3306,48629,616,23
+2026-11-03,Meta Ads,Retargeting,2715,38549,438,11
+2026-11-04,Meta Ads,Retargeting,2687,31989,402,10
+2026-11-05,Meta Ads,Retargeting,2709,36764,435,19
+2026-11-06,Meta Ads,Retargeting,2675,34097,430,10
+2026-11-07,Meta Ads,Retargeting,2115,29422,329,8
+2026-11-08,Meta Ads,Retargeting,2303,30646,370,11
+2026-11-09,Meta Ads,Retargeting,3075,41962,518,16
+2026-11-10,Meta Ads,Retargeting,2948,40172,485,10
+2026-11-11,Meta Ads,Retargeting,3042,35899,460,12
+2026-11-12,Meta Ads,Retargeting,2664,35417,420,14
+2026-11-13,Meta Ads,Retargeting,3058,50665,590,11
+2026-11-14,Meta Ads,Retargeting,2068,29856,380,10
+2026-11-15,Meta Ads,Retargeting,2380,29845,365,14
+2026-11-16,Meta Ads,Retargeting,3484,46683,586,15
+2026-11-17,Meta Ads,Retargeting,2665,40086,458,20
+2026-11-18,Meta Ads,Retargeting,3533,50711,628,31
+2026-11-19,Meta Ads,Retargeting,3301,42811,557,10
+2026-11-20,Meta Ads,Retargeting,3352,48958,611,19
+2026-11-21,Meta Ads,Retargeting,2093,27270,339,8
+2026-11-22,Meta Ads,Retargeting,2441,31234,355,11
+2026-11-23,Meta Ads,Retargeting,3480,60503,658,11
+2026-11-24,Meta Ads,Retargeting,3117,50225,570,15
+2026-11-25,Meta Ads,Retargeting,2822,40144,469,6
+2026-11-26,Meta Ads,Retargeting,3223,45345,580,16
+2026-11-27,Meta Ads,Retargeting,2695,44065,525,13
+2026-11-28,Meta Ads,Retargeting,2150,27527,330,4
+2026-11-29,Meta Ads,Retargeting,1950,26896,347,9
+2026-11-30,Meta Ads,Retargeting,2705,42438,477,8
+2026-12-01,Meta Ads,Retargeting,3136,41061,465,9
+2026-12-02,Meta Ads,Retargeting,2978,41723,493,12
+2026-12-03,Meta Ads,Retargeting,2854,42182,502,8
+2026-12-04,Meta Ads,Retargeting,3437,43692,511,14
+2026-12-05,Meta Ads,Retargeting,2273,27583,357,10
+2026-12-06,Meta Ads,Retargeting,2034,24835,300,5
+2026-12-07,Meta Ads,Retargeting,2699,34453,391,14
+2026-12-08,Meta Ads,Retargeting,3028,34811,458,5
+2026-12-09,Meta Ads,Retargeting,3118,45424,527,13
+2026-12-10,Meta Ads,Retargeting,3398,53777,592,20
+2026-12-11,Meta Ads,Retargeting,2715,38502,494,18
+2026-12-12,Meta Ads,Retargeting,2435,28085,367,6
+2026-12-13,Meta Ads,Retargeting,1969,32114,383,11
+2026-12-14,Meta Ads,Retargeting,3084,52258,578,13
+2026-09-16,Instagram,Reels Promo,2550,33188,330,8
+2026-09-17,Instagram,Reels Promo,3107,39574,427,11
+2026-09-18,Instagram,Reels Promo,3030,48634,504,10
+2026-09-19,Instagram,Reels Promo,2308,29003,301,11
+2026-09-20,Instagram,Reels Promo,1851,28170,305,15
+2026-09-21,Instagram,Reels Promo,2767,37591,383,15
+2026-09-22,Instagram,Reels Promo,2965,50399,463,21
+2026-09-23,Instagram,Reels Promo,2626,34843,336,14
+2026-09-24,Instagram,Reels Promo,2873,36898,393,14
+2026-09-25,Instagram,Reels Promo,3343,43876,462,13
+2026-09-26,Instagram,Reels Promo,1892,23667,240,5
+2026-09-27,Instagram,Reels Promo,2163,34090,348,9
+2026-09-28,Instagram,Reels Promo,2626,36469,372,11
+2026-09-29,Instagram,Reels Promo,2526,34112,359,9
+2026-09-30,Instagram,Reels Promo,3111,43649,464,9
+2026-10-01,Instagram,Reels Promo,2597,39473,382,6
+2026-10-02,Instagram,Reels Promo,3093,44994,417,12
+2026-10-03,Instagram,Reels Promo,2018,28092,256,7
+2026-10-04,Instagram,Reels Promo,2300,28092,292,12
+2026-10-05,Instagram,Reels Promo,2944,47423,434,11
+2026-10-06,Instagram,Reels Promo,3186,44103,470,17
+2026-10-07,Instagram,Reels Promo,3145,45964,419,8
+2026-10-08,Instagram,Reels Promo,2486,30083,312,8
+2026-10-09,Instagram,Reels Promo,2492,30544,317,7
+2026-10-10,Instagram,Reels Promo,2043,24296,258,5
+2026-10-11,Instagram,Reels Promo,2130,26738,266,3
+2026-10-12,Instagram,Reels Promo,2533,34740,353,10
+2026-10-13,Instagram,Reels Promo,2951,52853,483,11
+2026-10-14,Instagram,Reels Promo,2515,42420,386,6
+2026-10-15,Instagram,Reels Promo,2775,32662,351,8
+2026-10-16,Instagram,Reels Promo,2914,42414,459,15
+2026-10-17,Instagram,Reels Promo,2125,28332,277,10
+2026-10-18,Instagram,Reels Promo,2171,29836,311,3
+2026-10-19,Instagram,Reels Promo,2646,38457,409,16
+2026-10-20,Instagram,Reels Promo,3001,45812,465,11
+2026-10-21,Instagram,Reels Promo,3115,45829,467,9
+2026-10-22,Instagram,Reels Promo,3048,44042,435,8
+2026-10-23,Instagram,Reels Promo,3213,45192,442,10
+2026-10-24,Instagram,Reels Promo,1828,32795,303,13
+2026-10-25,Instagram,Reels Promo,2207,37665,339,6
+2026-10-26,Instagram,Reels Promo,3109,49380,493,10
+2026-10-27,Instagram,Reels Promo,2550,38775,390,10
+2026-10-28,Instagram,Reels Promo,2872,38161,362,12
+2026-10-29,Instagram,Reels Promo,2973,40612,416,13
+2026-10-30,Instagram,Reels Promo,2530,41849,412,9
+2026-10-31,Instagram,Reels Promo,1864,23401,245,7
+2026-11-01,Instagram,Reels Promo,2168,29730,284,6
+2026-11-02,Instagram,Reels Promo,3336,47190,433,7
+2026-11-03,Instagram,Reels Promo,2588,32260,344,9
+2026-11-04,Instagram,Reels Promo,2551,30138,321,8
+2026-11-05,Instagram,Reels Promo,3102,40582,438,10
+2026-11-06,Instagram,Reels Promo,3010,45446,461,14
+2026-11-07,Instagram,Reels Promo,2012,25193,274,9
+2026-11-08,Instagram,Reels Promo,2168,29705,301,16
+2026-11-09,Instagram,Reels Promo,3015,37259,401,6
+2026-11-10,Instagram,Reels Promo,2958,37861,376,10
+2026-11-11,Instagram,Reels Promo,2613,37133,349,12
+2026-11-12,Instagram,Reels Promo,3339,57876,534,18
+2026-11-13,Instagram,Reels Promo,3267,45104,474,14
+2026-11-14,Instagram,Reels Promo,2080,28316,302,7
+2026-11-15,Instagram,Reels Promo,2097,28414,272,5
+2026-11-16,Instagram,Reels Promo,2869,43557,416,14
+2026-11-17,Instagram,Reels Promo,3007,40659,446,13
+2026-11-18,Instagram,Reels Promo,2489,32695,324,5
+2026-11-19,Instagram,Reels Promo,2696,36165,350,15
+2026-11-20,Instagram,Reels Promo,3209,38370,417,7
+2026-11-21,Instagram,Reels Promo,1890,24969,261,7
+2026-11-22,Instagram,Reels Promo,2135,29587,284,5
+2026-11-23,Instagram,Reels Promo,2898,46720,451,9
+2026-11-24,Instagram,Reels Promo,2871,38427,402,9
+2026-11-25,Instagram,Reels Promo,3345,48555,458,9
+2026-11-26,Instagram,Reels Promo,2745,44724,455,1
+2026-11-27,Instagram,Reels Promo,2474,36829,370,5
+2026-11-28,Instagram,Reels Promo,2075,27758,263,13
+2026-11-29,Instagram,Reels Promo,2291,30438,292,10
+2026-11-30,Instagram,Reels Promo,2911,41622,424,11
+2026-12-01,Instagram,Reels Promo,2942,41850,410,12
+2026-12-02,Instagram,Reels Promo,3155,49070,508,28
+2026-12-03,Instagram,Reels Promo,2801,43571,398,13
+2026-12-04,Instagram,Reels Promo,3180,40451,395,9
+2026-12-05,Instagram,Reels Promo,1958,32476,324,8
+2026-12-06,Instagram,Reels Promo,2129,26664,266,9
+2026-12-07,Instagram,Reels Promo,2562,39332,425,14
+2026-12-08,Instagram,Reels Promo,3121,44172,420,8
+2026-12-09,Instagram,Reels Promo,2848,42228,463,14
+2026-12-10,Instagram,Reels Promo,3298,56442,529,16
+2026-12-11,Instagram,Reels Promo,2474,39488,403,14
+2026-12-12,Instagram,Reels Promo,2251,28732,315,5
+2026-12-13,Instagram,Reels Promo,1998,24941,255,7
+2026-12-14,Instagram,Reels Promo,3276,46811,459,9
+2026-09-16,Instagram,Stories,1924,27389,289,5
+2026-09-17,Instagram,Stories,2391,34523,323,9
+2026-09-18,Instagram,Stories,2242,38985,358,6
+2026-09-19,Instagram,Stories,1500,20978,221,6
+2026-09-20,Instagram,Stories,1326,16932,179,2
+2026-09-21,Instagram,Stories,1901,30359,296,6
+2026-09-22,Instagram,Stories,2248,30496,332,5
+2026-09-23,Instagram,Stories,2147,33978,316,8
+2026-09-24,Instagram,Stories,2175,28994,311,9
+2026-09-25,Instagram,Stories,2373,36717,358,5
+2026-09-26,Instagram,Stories,1400,20760,186,3
+2026-09-27,Instagram,Stories,1661,22970,231,2
+2026-09-28,Instagram,Stories,2120,28050,278,6
+2026-09-29,Instagram,Stories,2223,38700,355,7
+2026-09-30,Instagram,Stories,1884,23558,247,8
+2026-10-01,Instagram,Stories,2010,29599,304,4
+2026-10-02,Instagram,Stories,2105,35918,344,7
+2026-10-03,Instagram,Stories,1438,16835,179,2
+2026-10-04,Instagram,Stories,1437,21595,225,6
+2026-10-05,Instagram,Stories,2417,35680,366,6
+2026-10-06,Instagram,Stories,2202,26591,281,3
+2026-10-07,Instagram,Stories,1968,24957,251,8
+2026-10-08,Instagram,Stories,2147,34024,312,8
+2026-10-09,Instagram,Stories,2009,26535,256,6
+2026-10-10,Instagram,Stories,1281,15492,159,6
+2026-10-11,Instagram,Stories,1631,23931,257,6
+2026-10-12,Instagram,Stories,2336,35600,342,11
+2026-10-13,Instagram,Stories,1928,26885,243,3
+2026-10-14,Instagram,Stories,1989,25949,265,5
+2026-10-15,Instagram,Stories,1974,28432,274,4
+2026-10-16,Instagram,Stories,2253,32789,327,8
+2026-10-17,Instagram,Stories,1547,22686,243,5
+2026-10-18,Instagram,Stories,1384,22866,215,5
+2026-10-19,Instagram,Stories,2133,31691,290,6
+2026-10-20,Instagram,Stories,2373,38812,368,10
+2026-10-21,Instagram,Stories,2240,26969,294,7
+2026-10-22,Instagram,Stories,2271,29175,298,3
+2026-10-23,Instagram,Stories,1945,24951,249,6
+2026-10-24,Instagram,Stories,1695,27007,260,4
+2026-10-25,Instagram,Stories,1423,19170,190,4
+2026-10-26,Instagram,Stories,2465,38804,382,5
+2026-10-27,Instagram,Stories,2218,29434,323,3
+2026-10-28,Instagram,Stories,2183,28162,292,4
+2026-10-29,Instagram,Stories,1969,33576,316,5
+2026-10-30,Instagram,Stories,2104,33797,329,7
+2026-10-31,Instagram,Stories,1579,24518,243,7
+2026-11-01,Instagram,Stories,1567,22841,222,10
+2026-11-02,Instagram,Stories,1834,22698,242,3
+2026-11-03,Instagram,Stories,2110,30676,281,9
+2026-11-04,Instagram,Stories,2313,33619,369,5
+2026-11-05,Instagram,Stories,2093,36949,332,8
+2026-11-06,Instagram,Stories,2361,36053,381,4
+2026-11-07,Instagram,Stories,1553,21828,200,4
+2026-11-08,Instagram,Stories,1521,24461,223,7
+2026-11-09,Instagram,Stories,2187,27876,295,8
+2026-11-10,Instagram,Stories,1890,28405,298,9
+2026-11-11,Instagram,Stories,2266,30070,311,2
+2026-11-12,Instagram,Stories,2057,30923,296,7
+2026-11-13,Instagram,Stories,2360,30491,317,8
+2026-11-14,Instagram,Stories,1305,18377,177,3
+2026-11-15,Instagram,Stories,1327,23449,218,1
+2026-11-16,Instagram,Stories,2404,30695,304,7
+2026-11-17,Instagram,Stories,2095,29381,279,3
+2026-11-18,Instagram,Stories,2233,37136,371,4
+2026-11-19,Instagram,Stories,2122,30452,287,10
+2026-11-20,Instagram,Stories,1869,28510,311,7
+2026-11-21,Instagram,Stories,1440,22996,218,4
+2026-11-22,Instagram,Stories,1654,28511,270,6
+2026-11-23,Instagram,Stories,2433,35048,317,7
+2026-11-24,Instagram,Stories,2153,32726,321,7
+2026-11-25,Instagram,Stories,2243,33096,330,11
+2026-11-26,Instagram,Stories,2089,26593,264,9
+2026-11-27,Instagram,Stories,2159,33993,310,4
+2026-11-28,Instagram,Stories,1626,19013,207,2
+2026-11-29,Instagram,Stories,1365,19592,200,5
+2026-11-30,Instagram,Stories,2279,27307,285,3
+2026-12-01,Instagram,Stories,1894,24635,258,5
+2026-12-02,Instagram,Stories,2383,28095,303,3
+2026-12-03,Instagram,Stories,2220,29919,290,4
+2026-12-04,Instagram,Stories,2160,30737,318,7
+2026-12-05,Instagram,Stories,1666,26921,262,3
+2026-12-06,Instagram,Stories,1462,21400,197,2
+2026-12-07,Instagram,Stories,2312,36649,356,7
+2026-12-08,Instagram,Stories,2410,35061,320,3
+2026-12-09,Instagram,Stories,2462,31127,309,3
+2026-12-10,Instagram,Stories,1915,30885,301,6
+2026-12-11,Instagram,Stories,2104,27561,280,4
+2026-12-12,Instagram,Stories,1509,21338,200,4
+2026-12-13,Instagram,Stories,1521,20183,193,0
+2026-12-14,Instagram,Stories,2413,37543,369,0
+2026-09-16,YouTube,Explainer,2504,130038,711,10
+2026-09-17,YouTube,Explainer,2496,101839,591,6
+2026-09-18,YouTube,Explainer,2142,86649,519,9
+2026-09-19,YouTube,Explainer,1849,75475,440,7
+2026-09-20,YouTube,Explainer,1865,94406,536,10
+2026-09-21,YouTube,Explainer,2275,99199,597,11
+2026-09-22,YouTube,Explainer,2044,102482,581,12
+2026-09-23,YouTube,Explainer,2383,117730,660,17
+2026-09-24,YouTube,Explainer,2078,82809,501,11
+2026-09-25,YouTube,Explainer,2178,85598,550,9
+2026-09-26,YouTube,Explainer,1714,73135,480,8
+2026-09-27,YouTube,Explainer,1764,70557,427,2
+2026-09-28,YouTube,Explainer,2069,85565,524,9
+2026-09-29,YouTube,Explainer,2529,98335,610,11
+2026-09-30,YouTube,Explainer,2686,137632,779,12
+2026-10-01,YouTube,Explainer,2664,137463,765,13
+2026-10-02,YouTube,Explainer,2431,119193,647,7
+2026-10-03,YouTube,Explainer,1741,64444,415,3
+2026-10-04,YouTube,Explainer,1665,79622,434,5
+2026-10-05,YouTube,Explainer,2452,92311,569,14
+2026-10-06,YouTube,Explainer,2284,113243,624,12
+2026-10-07,YouTube,Explainer,2366,101424,650,19
+2026-10-08,YouTube,Explainer,2452,120665,671,7
+2026-10-09,YouTube,Explainer,2124,84941,478,12
+2026-10-10,YouTube,Explainer,1841,73042,444,7
+2026-10-11,YouTube,Explainer,1529,68986,388,8
+2026-10-12,YouTube,Explainer,2469,108140,590,9
+2026-10-13,YouTube,Explainer,2155,101817,630,9
+2026-10-14,YouTube,Explainer,2252,109614,608,12
+2026-10-15,YouTube,Explainer,2349,91230,581,10
+2026-10-16,YouTube,Explainer,2285,96732,535,9
+2026-10-17,YouTube,Explainer,1804,73583,412,8
+2026-10-18,YouTube,Explainer,1647,70299,447,3
+2026-10-19,YouTube,Explainer,2584,104798,580,7
+2026-10-20,YouTube,Explainer,2043,87811,568,9
+2026-10-21,YouTube,Explainer,2668,144463,780,19
+2026-10-22,YouTube,Explainer,2317,89143,560,10
+2026-10-23,YouTube,Explainer,2138,90583,557,11
+2026-10-24,YouTube,Explainer,1826,84202,478,5
+2026-10-25,YouTube,Explainer,1880,66040,432,8
+2026-10-26,YouTube,Explainer,2150,95252,604,9
+2026-10-27,YouTube,Explainer,2413,94894,571,8
+2026-10-28,YouTube,Explainer,2155,97108,588,5
+2026-10-29,YouTube,Explainer,2462,105575,687,19
+2026-10-30,YouTube,Explainer,2479,102238,633,8
+2026-10-31,YouTube,Explainer,1728,68556,443,8
+2026-11-01,YouTube,Explainer,1837,73270,443,5
+2026-11-02,YouTube,Explainer,2652,133909,733,18
+2026-11-03,YouTube,Explainer,2281,108400,634,8
+2026-11-04,YouTube,Explainer,2498,109755,670,12
+2026-11-05,YouTube,Explainer,2675,118348,778,6
+2026-11-06,YouTube,Explainer,2494,110166,638,7
+2026-11-07,YouTube,Explainer,1484,62779,380,5
+2026-11-08,YouTube,Explainer,1835,61844,401,3
+2026-11-09,YouTube,Explainer,2554,99137,576,7
+2026-11-10,YouTube,Explainer,2623,90448,577,7
+2026-11-11,YouTube,Explainer,2216,74373,489,11
+2026-11-12,YouTube,Explainer,2643,116728,635,10
+2026-11-13,YouTube,Explainer,2248,91927,587,6
+2026-11-14,YouTube,Explainer,1414,63828,356,4
+2026-11-15,YouTube,Explainer,1706,68171,392,13
+2026-11-16,YouTube,Explainer,2396,99418,629,15
+2026-11-17,YouTube,Explainer,2197,104709,580,8
+2026-11-18,YouTube,Explainer,2388,88070,519,6
+2026-11-19,YouTube,Explainer,2396,91283,587,10
+2026-11-20,YouTube,Explainer,2348,84219,526,8
+2026-11-21,YouTube,Explainer,1876,85253,495,4
+2026-11-22,YouTube,Explainer,1764,72139,447,7
+2026-11-23,YouTube,Explainer,2627,114699,672,13
+2026-11-24,YouTube,Explainer,2342,90367,584,8
+2026-11-25,YouTube,Explainer,2381,80439,527,14
+2026-11-26,YouTube,Explainer,2352,110714,635,11
+2026-11-27,YouTube,Explainer,2685,132471,732,6
+2026-11-28,YouTube,Explainer,1762,68972,406,6
+2026-11-29,YouTube,Explainer,1499,68226,420,5
+2026-11-30,YouTube,Explainer,2233,106671,585,8
+2026-12-01,YouTube,Explainer,2111,101862,580,12
+2026-12-02,YouTube,Explainer,2568,101477,642,13
+2026-12-03,YouTube,Explainer,2556,92266,560,5
+2026-12-04,YouTube,Explainer,2426,83606,534,7
+2026-12-05,YouTube,Explainer,1466,73842,421,5
+2026-12-06,YouTube,Explainer,1447,68789,385,5
+2026-12-07,YouTube,Explainer,2241,76241,503,10
+2026-12-08,YouTube,Explainer,2263,86663,569,13
+2026-12-09,YouTube,Explainer,2669,100214,630,11
+2026-12-10,YouTube,Explainer,2536,102657,557,3
+2026-12-11,YouTube,Explainer,2291,94489,541,10
+2026-12-12,YouTube,Explainer,1573,54759,361,6
+2026-12-13,YouTube,Explainer,1430,62921,391,12
+2026-12-14,YouTube,Explainer,2542,115572,706,11
+2026-09-16,YouTube,Shorts,2001,101827,583,9
+2026-09-17,YouTube,Shorts,1856,72796,461,6
+2026-09-18,YouTube,Shorts,1961,85516,495,6
+2026-09-19,YouTube,Shorts,1089,43974,249,6
+2026-09-20,YouTube,Shorts,1041,45072,265,2
+2026-09-21,YouTube,Shorts,1804,88940,500,2
+2026-09-22,YouTube,Shorts,1887,81598,447,3
+2026-09-23,YouTube,Shorts,1973,82101,455,6
+2026-09-24,YouTube,Shorts,1720,73931,452,4
+2026-09-25,YouTube,Shorts,1590,75942,419,2
+2026-09-26,YouTube,Shorts,1275,51494,306,4
+2026-09-27,YouTube,Shorts,1226,56994,318,2
+2026-09-28,YouTube,Shorts,1941,84961,464,4
+2026-09-29,YouTube,Shorts,1723,80323,466,9
+2026-09-30,YouTube,Shorts,1790,64569,418,6
+2026-10-01,YouTube,Shorts,1870,86135,484,11
+2026-10-02,YouTube,Shorts,1796,73820,425,5
+2026-10-03,YouTube,Shorts,1294,51838,291,1
+2026-10-04,YouTube,Shorts,1398,51749,304,4
+2026-10-05,YouTube,Shorts,1840,69522,414,4
+2026-10-06,YouTube,Shorts,1523,69836,416,5
+2026-10-07,YouTube,Shorts,1612,78206,423,7
+2026-10-08,YouTube,Shorts,1852,74731,424,5
+2026-10-09,YouTube,Shorts,1603,75441,433,5
+2026-10-10,YouTube,Shorts,1302,60638,357,8
+2026-10-11,YouTube,Shorts,1292,44882,288,4
+2026-10-12,YouTube,Shorts,1716,65172,422,5
+2026-10-13,YouTube,Shorts,1940,87853,535,9
+2026-10-14,YouTube,Shorts,1941,83567,526,7
+2026-10-15,YouTube,Shorts,1638,70024,424,3
+2026-10-16,YouTube,Shorts,1822,73194,475,9
+2026-10-17,YouTube,Shorts,1380,57868,333,7
+2026-10-18,YouTube,Shorts,1353,60659,347,5
+2026-10-19,YouTube,Shorts,1592,58891,352,6
+2026-10-20,YouTube,Shorts,1659,77197,450,8
+2026-10-21,YouTube,Shorts,1628,77507,448,6
+2026-10-22,YouTube,Shorts,1981,75781,459,6
+2026-10-23,YouTube,Shorts,1812,82808,475,5
+2026-10-24,YouTube,Shorts,1167,44259,276,5
+2026-10-25,YouTube,Shorts,1191,53662,344,5
+2026-10-26,YouTube,Shorts,1641,61017,361,5
+2026-10-27,YouTube,Shorts,1733,57612,379,6
+2026-10-28,YouTube,Shorts,1524,63795,402,4
+2026-10-29,YouTube,Shorts,1756,63151,390,10
+2026-10-30,YouTube,Shorts,1522,64430,388,3
+2026-10-31,YouTube,Shorts,1307,51220,335,5
+2026-11-01,YouTube,Shorts,1267,52195,325,4
+2026-11-02,YouTube,Shorts,1797,76630,443,5
+2026-11-03,YouTube,Shorts,1799,72971,455,5
+2026-11-04,YouTube,Shorts,1659,74130,486,5
+2026-11-05,YouTube,Shorts,1789,71533,456,6
+2026-11-06,YouTube,Shorts,1772,80222,488,9
+2026-11-07,YouTube,Shorts,1333,53790,296,2
+2026-11-08,YouTube,Shorts,1262,45534,284,3
+2026-11-09,YouTube,Shorts,1548,61296,361,5
+2026-11-10,YouTube,Shorts,1837,85631,463,4
+2026-11-11,YouTube,Shorts,1821,67470,433,2
+2026-11-12,YouTube,Shorts,1742,67761,401,6
+2026-11-13,YouTube,Shorts,1737,82435,462,5
+2026-11-14,YouTube,Shorts,1392,56020,354,5
+2026-11-15,YouTube,Shorts,1290,49053,312,3
+2026-11-16,YouTube,Shorts,1760,69066,387,5
+2026-11-17,YouTube,Shorts,1816,66782,399,4
+2026-11-18,YouTube,Shorts,1720,69192,386,1
+2026-11-19,YouTube,Shorts,1536,79948,451,8
+2026-11-20,YouTube,Shorts,1631,72520,451,7
+2026-11-21,YouTube,Shorts,1143,48827,304,3
+2026-11-22,YouTube,Shorts,1403,53324,343,5
+2026-11-23,YouTube,Shorts,1516,64757,359,4
+2026-11-24,YouTube,Shorts,1684,80100,470,7
+2026-11-25,YouTube,Shorts,1696,76983,460,2
+2026-11-26,YouTube,Shorts,1518,57575,366,7
+2026-11-27,YouTube,Shorts,1509,52658,333,3
+2026-11-28,YouTube,Shorts,1403,59304,350,5
+2026-11-29,YouTube,Shorts,1109,49719,274,9
+2026-11-30,YouTube,Shorts,1522,59449,372,1
+2026-12-01,YouTube,Shorts,1954,74847,466,12
+2026-12-02,YouTube,Shorts,1836,87421,477,3
+2026-12-03,YouTube,Shorts,1643,69681,413,5
+2026-12-04,YouTube,Shorts,1751,73514,415,6
+2026-12-05,YouTube,Shorts,1091,39166,248,2
+2026-12-06,YouTube,Shorts,1077,50774,276,6
+2026-12-07,YouTube,Shorts,1867,73789,427,5
+2026-12-08,YouTube,Shorts,1605,61710,353,4
+2026-12-09,YouTube,Shorts,1561,69270,446,4
+2026-12-10,YouTube,Shorts,1943,68747,427,5
+2026-12-11,YouTube,Shorts,1842,70738,412,4
+2026-12-12,YouTube,Shorts,1165,50188,289,3
+2026-12-13,YouTube,Shorts,1330,57673,327,4
+2026-12-14,YouTube,Shorts,2001,90113,509,7
+2026-09-16,Email,Newsletter,447,10339,404,49
+2026-09-17,Email,Newsletter,348,8623,352,41
+2026-09-18,Email,Newsletter,357,8943,351,47
+2026-09-19,Email,Newsletter,258,6685,254,37
+2026-09-20,Email,Newsletter,265,7802,284,29
+2026-09-21,Email,Newsletter,407,8514,360,44
+2026-09-22,Email,Newsletter,413,12799,474,55
+2026-09-23,Email,Newsletter,442,13744,514,42
+2026-09-24,Email,Newsletter,353,10654,402,47
+2026-09-25,Email,Newsletter,370,10368,380,49
+2026-09-26,Email,Newsletter,314,6487,284,27
+2026-09-27,Email,Newsletter,295,7263,298,32
+2026-09-28,Email,Newsletter,435,12089,440,47
+2026-09-29,Email,Newsletter,366,8816,381,32
+2026-09-30,Email,Newsletter,362,7794,327,41
+2026-10-01,Email,Newsletter,391,9493,392,43
+2026-10-02,Email,Newsletter,427,11200,436,42
+2026-10-03,Email,Newsletter,288,7920,331,43
+2026-10-04,Email,Newsletter,291,7496,274,26
+2026-10-05,Email,Newsletter,406,9977,403,43
+2026-10-06,Email,Newsletter,425,10834,395,53
+2026-10-07,Email,Newsletter,395,9078,346,37
+2026-10-08,Email,Newsletter,345,10472,405,48
+2026-10-09,Email,Newsletter,338,9769,361,63
+2026-10-10,Email,Newsletter,307,6434,268,25
+2026-10-11,Email,Newsletter,255,6475,259,37
+2026-10-12,Email,Newsletter,344,8570,314,46
+2026-10-13,Email,Newsletter,360,8077,321,34
+2026-10-14,Email,Newsletter,399,10394,384,39
+2026-10-15,Email,Newsletter,409,11998,469,71
+2026-10-16,Email,Newsletter,444,9846,405,42
+2026-10-17,Email,Newsletter,278,7366,307,37
+2026-10-18,Email,Newsletter,283,7023,256,18
+2026-10-19,Email,Newsletter,440,9845,390,37
+2026-10-20,Email,Newsletter,354,11330,410,41
+2026-10-21,Email,Newsletter,423,10261,444,58
+2026-10-22,Email,Newsletter,414,9805,415,44
+2026-10-23,Email,Newsletter,380,8287,359,39
+2026-10-24,Email,Newsletter,236,7483,276,33
+2026-10-25,Email,Newsletter,280,6109,251,26
+2026-10-26,Email,Newsletter,374,8588,350,39
+2026-10-27,Email,Newsletter,394,10742,411,53
+2026-10-28,Email,Newsletter,404,10427,397,43
+2026-10-29,Email,Newsletter,436,10932,425,42
+2026-10-30,Email,Newsletter,410,11851,459,54
+2026-10-31,Email,Newsletter,282,6525,270,32
+2026-11-01,Email,Newsletter,284,6267,248,19
+2026-11-02,Email,Newsletter,426,9011,379,77
+2026-11-03,Email,Newsletter,403,10614,424,34
+2026-11-04,Email,Newsletter,368,8059,329,23
+2026-11-05,Email,Newsletter,369,9639,422,44
+2026-11-06,Email,Newsletter,378,9883,382,63
+2026-11-07,Email,Newsletter,289,7631,308,26
+2026-11-08,Email,Newsletter,289,6436,282,33
+2026-11-09,Email,Newsletter,387,10295,448,59
+2026-11-10,Email,Newsletter,418,11342,477,53
+2026-11-11,Email,Newsletter,437,11679,447,53
+2026-11-12,Email,Newsletter,441,11702,504,70
+2026-11-13,Email,Newsletter,387,11149,419,63
+2026-11-14,Email,Newsletter,247,5165,225,21
+2026-11-15,Email,Newsletter,261,6355,239,48
+2026-11-16,Email,Newsletter,345,9264,354,26
+2026-11-17,Email,Newsletter,365,8117,331,30
+2026-11-18,Email,Newsletter,454,12095,486,59
+2026-11-19,Email,Newsletter,401,9640,373,42
+2026-11-20,Email,Newsletter,444,10448,423,50
+2026-11-21,Email,Newsletter,269,6609,241,25
+2026-11-22,Email,Newsletter,265,6678,243,38
+2026-11-23,Email,Newsletter,399,9401,367,45
+2026-11-24,Email,Newsletter,339,8542,371,48
+2026-11-25,Email,Newsletter,361,11438,419,47
+2026-11-26,Email,Newsletter,354,7549,326,30
+2026-11-27,Email,Newsletter,377,9060,329,54
+2026-11-28,Email,Newsletter,268,7684,301,29
+2026-11-29,Email,Newsletter,314,7418,325,35
+2026-11-30,Email,Newsletter,440,9622,398,43
+2026-12-01,Email,Newsletter,344,7149,303,34
+2026-12-02,Email,Newsletter,391,10224,412,46
+2026-12-03,Email,Newsletter,337,7496,294,33
+2026-12-04,Email,Newsletter,347,7511,312,44
+2026-12-05,Email,Newsletter,301,7205,311,30
+2026-12-06,Email,Newsletter,286,6938,251,33
+2026-12-07,Email,Newsletter,369,8321,361,40
+2026-12-08,Email,Newsletter,448,9016,394,50
+2026-12-09,Email,Newsletter,349,9900,393,53
+2026-12-10,Email,Newsletter,398,12240,448,61
+2026-12-11,Email,Newsletter,425,12226,478,58
+2026-12-12,Email,Newsletter,262,6381,264,42
+2026-12-13,Email,Newsletter,270,8338,313,36
+2026-12-14,Email,Newsletter,414,9583,367,27
+2026-09-16,Email,Abandoned Lead,312,8389,341,33
+2026-09-17,Email,Abandoned Lead,322,7775,326,28
+2026-09-18,Email,Abandoned Lead,313,8347,356,29
+2026-09-19,Email,Abandoned Lead,174,4810,191,14
+2026-09-20,Email,Abandoned Lead,197,4936,199,17
+2026-09-21,Email,Abandoned Lead,257,5913,247,22
+2026-09-22,Email,Abandoned Lead,274,8302,308,33
+2026-09-23,Email,Abandoned Lead,271,7333,298,25
+2026-09-24,Email,Abandoned Lead,269,7058,301,25
+2026-09-25,Email,Abandoned Lead,288,7036,292,33
+2026-09-26,Email,Abandoned Lead,183,4454,166,11
+2026-09-27,Email,Abandoned Lead,175,3948,169,12
+2026-09-28,Email,Abandoned Lead,287,7212,270,31
+2026-09-29,Email,Abandoned Lead,261,6386,276,34
+2026-09-30,Email,Abandoned Lead,307,9128,337,20
+2026-10-01,Email,Abandoned Lead,272,7005,271,23
+2026-10-02,Email,Abandoned Lead,320,7708,314,17
+2026-10-03,Email,Abandoned Lead,185,4443,194,22
+2026-10-04,Email,Abandoned Lead,174,4327,175,18
+2026-10-05,Email,Abandoned Lead,328,7770,318,36
+2026-10-06,Email,Abandoned Lead,300,7382,283,33
+2026-10-07,Email,Abandoned Lead,297,7356,304,34
+2026-10-08,Email,Abandoned Lead,314,7355,295,25
+2026-10-09,Email,Abandoned Lead,326,7960,331,26
+2026-10-10,Email,Abandoned Lead,219,5342,207,17
+2026-10-11,Email,Abandoned Lead,213,5148,208,22
+2026-10-12,Email,Abandoned Lead,290,5912,258,15
+2026-10-13,Email,Abandoned Lead,254,6036,262,19
+2026-10-14,Email,Abandoned Lead,333,9986,361,39
+2026-10-15,Email,Abandoned Lead,300,7900,310,22
+2026-10-16,Email,Abandoned Lead,334,9132,344,27
+2026-10-17,Email,Abandoned Lead,233,7266,267,28
+2026-10-18,Email,Abandoned Lead,188,4544,166,12
+2026-10-19,Email,Abandoned Lead,263,8007,307,19
+2026-10-20,Email,Abandoned Lead,308,7153,271,29
+2026-10-21,Email,Abandoned Lead,328,8288,325,32
+2026-10-22,Email,Abandoned Lead,274,7869,321,36
+2026-10-23,Email,Abandoned Lead,254,6058,225,28
+2026-10-24,Email,Abandoned Lead,219,4745,198,27
+2026-10-25,Email,Abandoned Lead,179,3597,157,14
+2026-10-26,Email,Abandoned Lead,291,6818,290,25
+2026-10-27,Email,Abandoned Lead,301,7261,318,30
+2026-10-28,Email,Abandoned Lead,323,7357,292,27
+2026-10-29,Email,Abandoned Lead,260,7706,290,23
+2026-10-30,Email,Abandoned Lead,331,7831,330,19
+2026-10-31,Email,Abandoned Lead,201,5353,209,16
+2026-11-01,Email,Abandoned Lead,212,5665,218,12
+2026-11-02,Email,Abandoned Lead,262,6596,259,16
+2026-11-03,Email,Abandoned Lead,300,6833,274,41
+2026-11-04,Email,Abandoned Lead,331,7725,320,37
+2026-11-05,Email,Abandoned Lead,323,6858,291,21
+2026-11-06,Email,Abandoned Lead,332,9135,369,41
+2026-11-07,Email,Abandoned Lead,232,5053,202,19
+2026-11-08,Email,Abandoned Lead,178,5045,202,19
+2026-11-09,Email,Abandoned Lead,293,6970,287,27
+2026-11-10,Email,Abandoned Lead,277,6100,243,28
+2026-11-11,Email,Abandoned Lead,295,6713,287,27
+2026-11-12,Email,Abandoned Lead,260,6172,232,13
+2026-11-13,Email,Abandoned Lead,305,6540,267,27
+2026-11-14,Email,Abandoned Lead,212,5405,220,21
+2026-11-15,Email,Abandoned Lead,186,5158,206,18
+2026-11-16,Email,Abandoned Lead,288,7848,304,24
+2026-11-17,Email,Abandoned Lead,292,6463,257,34
+2026-11-18,Email,Abandoned Lead,311,8372,328,39
+2026-11-19,Email,Abandoned Lead,284,7313,276,27
+2026-11-20,Email,Abandoned Lead,331,7790,295,30
+2026-11-21,Email,Abandoned Lead,213,5821,214,26
+2026-11-22,Email,Abandoned Lead,221,6739,248,18
+2026-11-23,Email,Abandoned Lead,291,8761,320,35
+2026-11-24,Email,Abandoned Lead,264,5729,229,22
+2026-11-25,Email,Abandoned Lead,282,8229,319,27
+2026-11-26,Email,Abandoned Lead,322,8087,352,45
+2026-11-27,Email,Abandoned Lead,258,6121,230,13
+2026-11-28,Email,Abandoned Lead,217,5729,223,13
+2026-11-29,Email,Abandoned Lead,174,3945,165,13
+2026-11-30,Email,Abandoned Lead,328,9086,365,36
+2026-12-01,Email,Abandoned Lead,262,6973,261,22
+2026-12-02,Email,Abandoned Lead,274,6257,252,32
+2026-12-03,Email,Abandoned Lead,330,8432,367,27
+2026-12-04,Email,Abandoned Lead,335,7990,342,40
+2026-12-05,Email,Abandoned Lead,199,5306,211,17
+2026-12-06,Email,Abandoned Lead,213,5079,217,19
+2026-12-07,Email,Abandoned Lead,291,6478,270,25
+2026-12-08,Email,Abandoned Lead,284,8623,327,34
+2026-12-09,Email,Abandoned Lead,287,6134,267,27
+2026-12-10,Email,Abandoned Lead,259,6033,252,22
+2026-12-11,Email,Abandoned Lead,334,8064,326,22
+2026-12-12,Email,Abandoned Lead,215,5837,221,15
+2026-12-13,Email,Abandoned Lead,203,4289,183,18
+2026-12-14,Email,Abandoned Lead,304,7973,289,20
+2026-09-16,LinkedIn Ads,Sponsored Content,3499,6555,56,5
+2026-09-17,LinkedIn Ads,Sponsored Content,4080,9171,79,8
+2026-09-18,LinkedIn Ads,Sponsored Content,3496,8748,74,4
+2026-09-19,LinkedIn Ads,Sponsored Content,2406,4890,38,4
+2026-09-20,LinkedIn Ads,Sponsored Content,2208,5518,43,2
+2026-09-21,LinkedIn Ads,Sponsored Content,3273,6777,56,4
+2026-09-22,LinkedIn Ads,Sponsored Content,3973,9399,82,3
+2026-09-23,LinkedIn Ads,Sponsored Content,3629,7597,65,6
+2026-09-24,LinkedIn Ads,Sponsored Content,4095,9663,79,4
+2026-09-25,LinkedIn Ads,Sponsored Content,4128,7751,68,1
+2026-09-26,LinkedIn Ads,Sponsored Content,2227,5002,38,1
+2026-09-27,LinkedIn Ads,Sponsored Content,2922,7581,56,4
+2026-09-28,LinkedIn Ads,Sponsored Content,4140,9406,82,10
+2026-09-29,LinkedIn Ads,Sponsored Content,3745,10339,76,5
+2026-09-30,LinkedIn Ads,Sponsored Content,3410,6880,55,3
+2026-10-01,LinkedIn Ads,Sponsored Content,3915,9736,72,4
+2026-10-02,LinkedIn Ads,Sponsored Content,4161,9261,72,2
+2026-10-03,LinkedIn Ads,Sponsored Content,2236,4927,38,3
+2026-10-04,LinkedIn Ads,Sponsored Content,2405,5284,38,4
+2026-10-05,LinkedIn Ads,Sponsored Content,3573,8883,71,5
+2026-10-06,LinkedIn Ads,Sponsored Content,3633,8121,69,3
+2026-10-07,LinkedIn Ads,Sponsored Content,3711,9801,76,11
+2026-10-08,LinkedIn Ads,Sponsored Content,3656,7932,68,4
+2026-10-09,LinkedIn Ads,Sponsored Content,3472,7555,56,4
+2026-10-10,LinkedIn Ads,Sponsored Content,2911,7166,58,1
+2026-10-11,LinkedIn Ads,Sponsored Content,2759,7882,58,5
+2026-10-12,LinkedIn Ads,Sponsored Content,3987,8434,69,4
+2026-10-13,LinkedIn Ads,Sponsored Content,3418,6983,56,2
+2026-10-14,LinkedIn Ads,Sponsored Content,3944,9346,78,3
+2026-10-15,LinkedIn Ads,Sponsored Content,3527,9256,74,1
+2026-10-16,LinkedIn Ads,Sponsored Content,3231,8923,66,2
+2026-10-17,LinkedIn Ads,Sponsored Content,2750,6516,53,2
+2026-10-18,LinkedIn Ads,Sponsored Content,2321,4572,37,1
+2026-10-19,LinkedIn Ads,Sponsored Content,4159,10036,73,8
+2026-10-20,LinkedIn Ads,Sponsored Content,4168,10279,88,2
+2026-10-21,LinkedIn Ads,Sponsored Content,4007,10483,80,6
+2026-10-22,LinkedIn Ads,Sponsored Content,3269,7168,57,1
+2026-10-23,LinkedIn Ads,Sponsored Content,3937,8407,63,3
+2026-10-24,LinkedIn Ads,Sponsored Content,2665,5773,45,0
+2026-10-25,LinkedIn Ads,Sponsored Content,2883,7252,53,3
+2026-10-26,LinkedIn Ads,Sponsored Content,3177,6712,54,2
+2026-10-27,LinkedIn Ads,Sponsored Content,3845,9786,71,2
+2026-10-28,LinkedIn Ads,Sponsored Content,4232,9998,81,6
+2026-10-29,LinkedIn Ads,Sponsored Content,3175,6770,57,5
+2026-10-30,LinkedIn Ads,Sponsored Content,4232,8341,67,6
+2026-10-31,LinkedIn Ads,Sponsored Content,2917,6440,54,1
+2026-11-01,LinkedIn Ads,Sponsored Content,2466,5094,41,6
+2026-11-02,LinkedIn Ads,Sponsored Content,3292,8045,61,2
+2026-11-03,LinkedIn Ads,Sponsored Content,4090,7989,68,6
+2026-11-04,LinkedIn Ads,Sponsored Content,4097,10606,85,3
+2026-11-05,LinkedIn Ads,Sponsored Content,3503,7246,55,2
+2026-11-06,LinkedIn Ads,Sponsored Content,3766,8600,72,7
+2026-11-07,LinkedIn Ads,Sponsored Content,2891,7038,50,3
+2026-11-08,LinkedIn Ads,Sponsored Content,2505,5208,43,4
+2026-11-09,LinkedIn Ads,Sponsored Content,4158,10005,78,1
+2026-11-10,LinkedIn Ads,Sponsored Content,4048,10647,78,4
+2026-11-11,LinkedIn Ads,Sponsored Content,3954,10288,82,3
+2026-11-12,LinkedIn Ads,Sponsored Content,3695,9166,68,1
+2026-11-13,LinkedIn Ads,Sponsored Content,4131,9718,71,2
+2026-11-14,LinkedIn Ads,Sponsored Content,2598,5679,42,1
+2026-11-15,LinkedIn Ads,Sponsored Content,2471,5454,47,4
+2026-11-16,LinkedIn Ads,Sponsored Content,3824,8238,61,6
+2026-11-17,LinkedIn Ads,Sponsored Content,4014,8232,68,2
+2026-11-18,LinkedIn Ads,Sponsored Content,4189,9796,80,6
+2026-11-19,LinkedIn Ads,Sponsored Content,3847,7382,64,2
+2026-11-20,LinkedIn Ads,Sponsored Content,3418,6447,56,4
+2026-11-21,LinkedIn Ads,Sponsored Content,2951,7252,60,5
+2026-11-22,LinkedIn Ads,Sponsored Content,2808,5846,48,2
+2026-11-23,LinkedIn Ads,Sponsored Content,3909,8106,69,3
+2026-11-24,LinkedIn Ads,Sponsored Content,4207,10970,87,3
+2026-11-25,LinkedIn Ads,Sponsored Content,3514,7363,58,4
+2026-11-26,LinkedIn Ads,Sponsored Content,3246,8503,66,4
+2026-11-27,LinkedIn Ads,Sponsored Content,4145,9193,72,8
+2026-11-28,LinkedIn Ads,Sponsored Content,2817,6487,50,4
+2026-11-29,LinkedIn Ads,Sponsored Content,2321,4271,37,2
+2026-11-30,LinkedIn Ads,Sponsored Content,3748,8663,72,5
+2026-12-01,LinkedIn Ads,Sponsored Content,4107,8739,72,7
+2026-12-02,LinkedIn Ads,Sponsored Content,3295,6267,52,0
+2026-12-03,LinkedIn Ads,Sponsored Content,3353,6759,53,3
+2026-12-04,LinkedIn Ads,Sponsored Content,4197,10185,85,3
+2026-12-05,LinkedIn Ads,Sponsored Content,2470,5732,45,5
+2026-12-06,LinkedIn Ads,Sponsored Content,2479,5472,46,5
+2026-12-07,LinkedIn Ads,Sponsored Content,3571,6938,59,3
+2026-12-08,LinkedIn Ads,Sponsored Content,3230,8035,65,3
+2026-12-09,LinkedIn Ads,Sponsored Content,4193,8959,67,4
+2026-12-10,LinkedIn Ads,Sponsored Content,4015,10776,80,4
+2026-12-11,LinkedIn Ads,Sponsored Content,3324,7285,57,6
+2026-12-12,LinkedIn Ads,Sponsored Content,2422,4836,41,2
+2026-12-13,LinkedIn Ads,Sponsored Content,2694,6084,44,2
+2026-12-14,LinkedIn Ads,Sponsored Content,4132,9188,73,0
+2026-09-16,LinkedIn Ads,Message Ads,3109,6847,59,2
+2026-09-17,LinkedIn Ads,Message Ads,2554,5426,41,2
+2026-09-18,LinkedIn Ads,Message Ads,2784,7620,56,2
+2026-09-19,LinkedIn Ads,Message Ads,1657,3880,31,3
+2026-09-20,LinkedIn Ads,Message Ads,1874,4125,36,1
+2026-09-21,LinkedIn Ads,Message Ads,2989,6695,49,2
+2026-09-22,LinkedIn Ads,Message Ads,2879,7228,54,1
+2026-09-23,LinkedIn Ads,Message Ads,3048,7444,56,2
+2026-09-24,LinkedIn Ads,Message Ads,2716,6282,52,2
+2026-09-25,LinkedIn Ads,Message Ads,3009,8120,62,4
+2026-09-26,LinkedIn Ads,Message Ads,1657,3802,33,1
+2026-09-27,LinkedIn Ads,Message Ads,2080,4733,41,2
+2026-09-28,LinkedIn Ads,Message Ads,3133,6437,53,3
+2026-09-29,LinkedIn Ads,Message Ads,2853,5840,51,0
+2026-09-30,LinkedIn Ads,Message Ads,2885,5763,45,2
+2026-10-01,LinkedIn Ads,Message Ads,2963,7323,54,1
+2026-10-02,LinkedIn Ads,Message Ads,2683,6308,46,3
+2026-10-03,LinkedIn Ads,Message Ads,1932,4245,34,1
+2026-10-04,LinkedIn Ads,Message Ads,2008,4353,33,1
+2026-10-05,LinkedIn Ads,Message Ads,3041,6767,50,6
+2026-10-06,LinkedIn Ads,Message Ads,2878,6602,54,2
+2026-10-07,LinkedIn Ads,Message Ads,2871,5840,45,1
+2026-10-08,LinkedIn Ads,Message Ads,3120,7098,53,2
+2026-10-09,LinkedIn Ads,Message Ads,2364,5678,45,2
+2026-10-10,LinkedIn Ads,Message Ads,1769,3639,29,2
+2026-10-11,LinkedIn Ads,Message Ads,2012,4544,35,1
+2026-10-12,LinkedIn Ads,Message Ads,2536,6125,53,2
+2026-10-13,LinkedIn Ads,Message Ads,2829,5566,45,1
+2026-10-14,LinkedIn Ads,Message Ads,2953,8026,59,2
+2026-10-15,LinkedIn Ads,Message Ads,2819,5169,45,2
+2026-10-16,LinkedIn Ads,Message Ads,2797,6004,49,2
+2026-10-17,LinkedIn Ads,Message Ads,1994,4531,36,0
+2026-10-18,LinkedIn Ads,Message Ads,1935,3969,32,0
+2026-10-19,LinkedIn Ads,Message Ads,2950,7301,62,5
+2026-10-20,LinkedIn Ads,Message Ads,2846,6697,54,4
+2026-10-21,LinkedIn Ads,Message Ads,2498,5044,44,3
+2026-10-22,LinkedIn Ads,Message Ads,2359,4956,40,3
+2026-10-23,LinkedIn Ads,Message Ads,2596,6736,55,1
+2026-10-24,LinkedIn Ads,Message Ads,1751,4952,36,0
+2026-10-25,LinkedIn Ads,Message Ads,1824,3767,31,1
+2026-10-26,LinkedIn Ads,Message Ads,2569,5635,47,1
+2026-10-27,LinkedIn Ads,Message Ads,2980,6687,51,1
+2026-10-28,LinkedIn Ads,Message Ads,2563,7156,52,1
+2026-10-29,LinkedIn Ads,Message Ads,3110,7063,57,1
+2026-10-30,LinkedIn Ads,Message Ads,3134,7275,52,3
+2026-10-31,LinkedIn Ads,Message Ads,1796,3510,30,4
+2026-11-01,LinkedIn Ads,Message Ads,1636,3361,27,0
+2026-11-02,LinkedIn Ads,Message Ads,2542,5852,51,1
+2026-11-03,LinkedIn Ads,Message Ads,2616,5579,42,4
+2026-11-04,LinkedIn Ads,Message Ads,3080,7744,57,3
+2026-11-05,LinkedIn Ads,Message Ads,2926,6333,48,1
+2026-11-06,LinkedIn Ads,Message Ads,3082,6811,57,3
+2026-11-07,LinkedIn Ads,Message Ads,1784,4428,34,0
+2026-11-08,LinkedIn Ads,Message Ads,1722,3781,28,0
+2026-11-09,LinkedIn Ads,Message Ads,2838,6452,55,1
+2026-11-10,LinkedIn Ads,Message Ads,2937,5818,48,3
+2026-11-11,LinkedIn Ads,Message Ads,2529,6118,50,2
+2026-11-12,LinkedIn Ads,Message Ads,2783,6348,51,0
+2026-11-13,LinkedIn Ads,Message Ads,2586,5637,47,3
+2026-11-14,LinkedIn Ads,Message Ads,1814,4028,32,1
+2026-11-15,LinkedIn Ads,Message Ads,1789,4191,34,1
+2026-11-16,LinkedIn Ads,Message Ads,2779,5528,45,1
+2026-11-17,LinkedIn Ads,Message Ads,3117,6897,58,3
+2026-11-18,LinkedIn Ads,Message Ads,2775,6756,59,0
+2026-11-19,LinkedIn Ads,Message Ads,2783,6822,52,1
+2026-11-20,LinkedIn Ads,Message Ads,2376,5447,47,1
+2026-11-21,LinkedIn Ads,Message Ads,1791,4272,32,2
+2026-11-22,LinkedIn Ads,Message Ads,1986,5046,36,1
+2026-11-23,LinkedIn Ads,Message Ads,2929,6702,53,2
+2026-11-24,LinkedIn Ads,Message Ads,2995,6069,48,1
+2026-11-25,LinkedIn Ads,Message Ads,2769,6016,48,1
+2026-11-26,LinkedIn Ads,Message Ads,2702,5404,46,2
+2026-11-27,LinkedIn Ads,Message Ads,2956,7159,62,1
+2026-11-28,LinkedIn Ads,Message Ads,2082,5353,41,1
+2026-11-29,LinkedIn Ads,Message Ads,1985,4427,37,2
+2026-11-30,LinkedIn Ads,Message Ads,2654,6546,52,0
+2026-12-01,LinkedIn Ads,Message Ads,2851,5565,45,0
+2026-12-02,LinkedIn Ads,Message Ads,2804,7357,56,3
+2026-12-03,LinkedIn Ads,Message Ads,2942,7232,54,1
+2026-12-04,LinkedIn Ads,Message Ads,2773,5640,45,0
+2026-12-05,LinkedIn Ads,Message Ads,2007,5144,42,1
+2026-12-06,LinkedIn Ads,Message Ads,2009,4035,33,2
+2026-12-07,LinkedIn Ads,Message Ads,2961,8097,59,3
+2026-12-08,LinkedIn Ads,Message Ads,2732,5687,43,1
+2026-12-09,LinkedIn Ads,Message Ads,2352,6512,48,0
+2026-12-10,LinkedIn Ads,Message Ads,2861,5271,45,0
+2026-12-11,LinkedIn Ads,Message Ads,2382,4798,39,1
+2026-12-12,LinkedIn Ads,Message Ads,1874,4461,33,2
+2026-12-13,LinkedIn Ads,Message Ads,1652,4115,32,2
+2026-12-14,LinkedIn Ads,Message Ads,3008,6521,49,3

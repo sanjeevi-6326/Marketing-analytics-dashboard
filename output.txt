@@ -1,0 +1,18 @@
+1170 rows. Total spend Rs 2,584,686, leads 15,086, CPL Rs 171
+                  spend    clicks   leads       cpl    ctr    cvr  spend_share  lead_share
+channel                                                                                   
+Email           56530.0   56674.0  6017.0     9.395  0.040  0.106        0.022       0.399
+Meta Ads       605072.0  101910.0  3220.0   187.911  0.012  0.032        0.234       0.213
+Google Search  627699.0   45089.0  2697.0   232.740  0.060  0.060        0.243       0.179
+YouTube        340693.0   85775.0  1270.0   268.262  0.006  0.015        0.132       0.084
+Instagram      416822.0   59404.0  1407.0   296.249  0.010  0.024        0.161       0.093
+LinkedIn Ads   537870.0    9754.0   475.0  1132.358  0.008  0.049        0.208       0.031
+
+CPL change, last 30 vs previous 30 days (campaigns):
+campaign
+Message Ads    35.0
+Stories        26.0
+Generic        15.0
+Competitor     13.0
+
+Last 30 vs previous 30: spend -0.5%, leads -4.6%
